@@ -7,6 +7,11 @@ groups:
   - heading: 'II. <a href="https://econ.duke.edu/">Duke</a> - undergraduate teaching'
     courses:
       - { name: ECON 355/288 International Trade, syllabus: /s/teaching/Syllabus_355_InternationalTrade_2026_Spring.pdf }
+  # Claude: section III, summer school slides (December 2026)
+  - heading: 'III. <a href="https://fen.uchile.cl/">University of Chile</a> - Summer School on Micro-to-Macro'  # Claude
+    courses:  # Claude
+      - { name: "Micro Origins of Aggregate Productivity - Class 1: Aggregation, from Hulten to Economies with Distortions (slides, in Spanish)", syllabus: /s/teaching/FEN_Class1_Aggregation.pdf }  # Claude
+      - { name: "Micro Origins of Aggregate Productivity - Class 2: Productivity in Chile, Industrial Policy and Tariffs (slides, in Spanish)", syllabus: /s/teaching/FEN_Class2_Applications.pdf }  # Claude
 
 predoctoral:
   - title: A Multidimensional Employment Quality Index for Brazil 2002-11

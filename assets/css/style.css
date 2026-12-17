@@ -154,6 +154,9 @@ h3 a { font-weight: 700; }
 .plain-list li { margin: 0 0 1em; }
 .plain-list li:last-child { margin-bottom: 0; }
 .course-list li { margin-bottom: .35em; }
+/* Claude 261216: small language buttons next to a course name */
+.lang-btn { display: inline-block; margin-left: .5em; padding: .05em .7em; border: 1px solid var(--accent); border-radius: 3px; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; white-space: nowrap; }
+.lang-btn:hover { background: var(--accent); color: #fff; text-decoration: none; }
 .data-list li { margin-bottom: .8em; }
 
 .also-at { color: var(--text-muted); }

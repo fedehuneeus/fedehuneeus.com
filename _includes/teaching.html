@@ -5,8 +5,8 @@
     {% for g in t.groups %}
     <h3>{{ g.heading }}</h3>
     <ul class="plain-list course-list">
-      {% comment %} Claude 261216: a course with "links" shows its name plus one button per link (e.g. English / Spanish) {% endcomment %}
-      {% for c in g.courses %}<li>{% if c.links %}<span class="entry-title">{{ c.name }}</span>{% for l in c.links %} <a class="lang-btn" href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}{% else %}<a class="entry-title" href="{{ c.syllabus | relative_url }}">{{ c.name }}</a>{% endif %}</li>{% endfor %}
+      {% comment %} Claude 261216: a course with "links" shows its name, then its links separated by | (e.g. English | Spanish) {% endcomment %}
+      {% for c in g.courses %}<li>{% if c.links %}<span class="entry-title">{{ c.name }}</span>{% for l in c.links %} | <a class="lang-link" href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}{% else %}<a class="entry-title" href="{{ c.syllabus | relative_url }}">{{ c.name }}</a>{% endif %}</li>{% endfor %}
     </ul>
     {% endfor %}
 

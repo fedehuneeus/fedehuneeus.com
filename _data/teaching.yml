@@ -11,11 +11,11 @@ groups:
   - heading: 'III. <a href="https://fen.uchile.cl/">University of Chile</a> - Summer School on Micro Origins of Aggregate Productivity'  # Claude
     courses:  # Claude
       # Claude 261216: one line per class, with a button for each language (user request)
-      - name: "Class 1: Aggregation, from Hulten to Economies with Distortions (slides)"
+      - name: "Class 1: Aggregation, from Hulten to Economies with Distortions"
         links:
           - { label: English, url: /s/teaching/FEN_Class1_Aggregation_EN.pdf }
           - { label: Spanish, url: /s/teaching/FEN_Class1_Aggregation.pdf }
-      - name: "Class 2: Productivity in Chile, Industrial Policy and Tariffs (slides)"
+      - name: "Class 2: Productivity in Chile, Industrial Policy and Tariffs"
         links:
           - { label: English, url: /s/teaching/FEN_Class2_Applications_EN.pdf }
           - { label: Spanish, url: /s/teaching/FEN_Class2_Applications.pdf }
